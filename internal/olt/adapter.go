@@ -261,47 +261,47 @@ type RemoteONUInfo struct {
 
 // ProvisionRequest carries validated inputs for dry-run CLI rendering (and gated Phase 2B).
 type ProvisionRequest struct {
-	Action      string `json:"action"` // authorize_bridge | authorize_pppoe | authorize_trunk | replace_sn | update_service | update_mgmt_ip | port_state | onu_admin | reboot | save_flash | unprovision | factory_reset
-	ONUID       string `json:"onu_id"`
-	SN          string `json:"sn,omitempty"`
-	ConfirmSN   string `json:"confirm_sn,omitempty"`
-	ONUType     string `json:"onu_type,omitempty"`
-	Name        string `json:"name,omitempty"`
-	Description string `json:"description,omitempty"`
-	VLAN        int    `json:"vlan,omitempty"`
-	VLAN2       int    `json:"vlan_2,omitempty"`
-	VLANList    string `json:"vlan_list,omitempty"`
-	UpProfile   string `json:"up_profile,omitempty"`
-	DownProfile string `json:"down_profile,omitempty"`
-	EthPort     int    `json:"eth_port,omitempty"`
-	EthPorts    string `json:"eth_ports,omitempty"`   // CSV ports 1..8 e.g. "1" or "1,2,3,4"
-	PortTarget  string `json:"port_target,omitempty"` // "" (legacy) | eth | veip | both
-	PortMode    string `json:"port_mode,omitempty"`   // "" (legacy) | tag | trunk | hybrid | transparent
-	PortState   string `json:"port_state,omitempty"`  // lock | unlock
-	AdminState  string `json:"admin_state,omitempty"` // enable | disable
-	PPPoEUser   string `json:"pppoe_user,omitempty"`
-	PPPoEPass   string `json:"pppoe_pass,omitempty"`
-	VLANProfile string `json:"vlan_profile,omitempty"`
-	ACSEnable        bool   `json:"acs_enable,omitempty"`
-	TR069VLAN        int    `json:"tr069_vlan,omitempty"`
-	TR069Pri         *int   `json:"tr069_pri,omitempty"`
-	UseDefaultACS    bool   `json:"use_default_acs,omitempty"`
-	ACSURL           string `json:"acs_url,omitempty"`
-	ACSUser          string `json:"acs_user,omitempty"`
-	ACSPass          string `json:"acs_pass,omitempty"`
-	ONTBrand         string `json:"ont_brand,omitempty"` // zte | huawei | fiberhome
-	MgmtEnable       bool   `json:"mgmt_enable,omitempty"`
-	MgmtMode         string `json:"mgmt_mode,omitempty"`         // service_based | flow_based
-	MgmtIPMode       string `json:"mgmt_ip_mode,omitempty"`      // static | dhcp
-	MgmtVLAN         int    `json:"mgmt_vlan,omitempty"`         // 1..4094 (dynamic, not hardcoded)
-	MgmtUpProfile    string `json:"mgmt_up_profile,omitempty"`   // TCONT 2 profile
-	MgmtDownProfile  string `json:"mgmt_down_profile,omitempty"` // GEM 2 traffic-limit downstream profile
-	MgmtIP           string `json:"mgmt_ip,omitempty"`
-	MgmtMask         string `json:"mgmt_mask,omitempty"`
-	MgmtGateway      string `json:"mgmt_gateway,omitempty"`
-	MgmtDNS1         string `json:"mgmt_dns1,omitempty"`
-	MgmtDNS2         string `json:"mgmt_dns2,omitempty"`
-	MgmtIPProfile    string `json:"mgmt_ip_profile,omitempty"`
+	Action              string `json:"action"` // authorize_bridge | authorize_pppoe | authorize_trunk | replace_sn | update_service | update_mgmt_ip | port_state | onu_admin | reboot | save_flash | unprovision | factory_reset
+	ONUID               string `json:"onu_id"`
+	SN                  string `json:"sn,omitempty"`
+	ConfirmSN           string `json:"confirm_sn,omitempty"`
+	ONUType             string `json:"onu_type,omitempty"`
+	Name                string `json:"name,omitempty"`
+	Description         string `json:"description,omitempty"`
+	VLAN                int    `json:"vlan,omitempty"`
+	VLAN2               int    `json:"vlan_2,omitempty"`
+	VLANList            string `json:"vlan_list,omitempty"`
+	UpProfile           string `json:"up_profile,omitempty"`
+	DownProfile         string `json:"down_profile,omitempty"`
+	EthPort             int    `json:"eth_port,omitempty"`
+	EthPorts            string `json:"eth_ports,omitempty"`   // CSV ports 1..8 e.g. "1" or "1,2,3,4"
+	PortTarget          string `json:"port_target,omitempty"` // "" (legacy) | eth | veip | both
+	PortMode            string `json:"port_mode,omitempty"`   // "" (legacy) | tag | trunk | hybrid | transparent
+	PortState           string `json:"port_state,omitempty"`  // lock | unlock
+	AdminState          string `json:"admin_state,omitempty"` // enable | disable
+	PPPoEUser           string `json:"pppoe_user,omitempty"`
+	PPPoEPass           string `json:"pppoe_pass,omitempty"`
+	VLANProfile         string `json:"vlan_profile,omitempty"`
+	ACSEnable           bool   `json:"acs_enable,omitempty"`
+	TR069VLAN           int    `json:"tr069_vlan,omitempty"`
+	TR069Pri            *int   `json:"tr069_pri,omitempty"`
+	UseDefaultACS       bool   `json:"use_default_acs,omitempty"`
+	ACSURL              string `json:"acs_url,omitempty"`
+	ACSUser             string `json:"acs_user,omitempty"`
+	ACSPass             string `json:"acs_pass,omitempty"`
+	ONTBrand            string `json:"ont_brand,omitempty"` // zte | huawei | fiberhome
+	MgmtEnable          bool   `json:"mgmt_enable,omitempty"`
+	MgmtMode            string `json:"mgmt_mode,omitempty"`         // service_based | flow_based
+	MgmtIPMode          string `json:"mgmt_ip_mode,omitempty"`      // static | dhcp
+	MgmtVLAN            int    `json:"mgmt_vlan,omitempty"`         // 1..4094 (dynamic, not hardcoded)
+	MgmtUpProfile       string `json:"mgmt_up_profile,omitempty"`   // TCONT 2 profile
+	MgmtDownProfile     string `json:"mgmt_down_profile,omitempty"` // GEM 2 traffic-limit downstream profile
+	MgmtIP              string `json:"mgmt_ip,omitempty"`
+	MgmtMask            string `json:"mgmt_mask,omitempty"`
+	MgmtGateway         string `json:"mgmt_gateway,omitempty"`
+	MgmtDNS1            string `json:"mgmt_dns1,omitempty"`
+	MgmtDNS2            string `json:"mgmt_dns2,omitempty"`
+	MgmtIPProfile       string `json:"mgmt_ip_profile,omitempty"`
 	MgmtVLANProfile     string `json:"mgmt_vlan_profile,omitempty"`
 	MgmtPri             *int   `json:"mgmt_pri,omitempty"`
 	MgmtRemoteAccess    *bool  `json:"mgmt_remote_access,omitempty"`

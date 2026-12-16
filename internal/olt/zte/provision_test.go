@@ -797,9 +797,8 @@ func TestUpdateMgmtIPActionAndCleanupHelper(t *testing.T) {
 	if !isZTENotExistCleanupErr("  no wan-ip 2", "%Error 20207: Wan ip not exist.") {
 		t.Fatal("expected true for no wan-ip 2 not exist")
 	}
-	if isZTENotExistCleanupErr("  no onu 128", "%Error 20207: not exist") {
-		// Note: isZTENotExistCleanupErr only receives action == update_mgmt_ip commands, which never contain no onu,
-		// and syntax error must always return false.
+	if !isZTENotExistCleanupErr("  no onu 128", "%Error 20207: not exist") {
+		t.Fatal("expected true for no-prefixed command with not-exist error (callers gate action == update_mgmt_ip)")
 	}
 	if isZTENotExistCleanupErr("  no wan-ip 2", "% Invalid input detected at '^' marker.") {
 		t.Fatal("expected false for CLI syntax error")

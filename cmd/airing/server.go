@@ -362,11 +362,11 @@ func newMux(cfg serverConfig) http.Handler {
 			st = olt.ONUMgmtStatus{ONUID: onuID, Enabled: false, IPMode: "inactive"}
 		}
 		writeJSON(w, http.StatusOK, map[string]any{
-			"key":          key,
-			"read_only":    true,
-			"found":        found,
-			"mgmt_status":  st,
-			"ip_profiles":  scan.IPProfiles,
+			"key":           key,
+			"read_only":     true,
+			"found":         found,
+			"mgmt_status":   st,
+			"ip_profiles":   scan.IPProfiles,
 			"vlan_profiles": scan.VLANProfiles,
 		})
 	}))
