@@ -9,8 +9,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/eventbus"
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/webhook"
+	"github.com/airing-labs/airing-go/internal/eventbus"
+	"github.com/airing-labs/airing-go/internal/webhook"
 )
 
 func signBody(secret, body string) string {

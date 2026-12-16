@@ -3,7 +3,7 @@
 ## Quick Start
 
 ```bash
-git clone https://github.com/G-A-S-UNIVERSE/airing-go.git
+git clone https://github.com/airing-labs/airing-go.git
 cd airing-go
 cp .env.example .env
 go test ./... -v -race -count=1

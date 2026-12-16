@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/olt"
+	"github.com/airing-labs/airing-go/internal/olt"
 )
 
 func TestPreviewProvisionModesAndAntiInjection(t *testing.T) {

@@ -6,7 +6,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/librenms"
+	"github.com/airing-labs/airing-go/internal/librenms"
 )
 
 // TestMockClientSatisfiesInterface proves the mock is usable from outside

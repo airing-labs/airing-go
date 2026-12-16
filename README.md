@@ -2,9 +2,9 @@
 
 > Vendor-neutral FTTH ISP automation platform — Go-native, standard library only, zero external runtime dependencies.
 
-[![CI](https://github.com/G-A-S-UNIVERSE/airing-go/actions/workflows/ci.yml/badge.svg)](https://github.com/G-A-S-UNIVERSE/airing-go/actions/workflows/ci.yml)
+[![CI](https://github.com/airing-labs/airing-go/actions/workflows/ci.yml/badge.svg)](https://github.com/airing-labs/airing-go/actions/workflows/ci.yml)
 [![Go](https://img.shields.io/badge/go-1.23%2B-blue.svg)](https://go.dev/)
-[![Release](https://img.shields.io/github/v/release/G-A-S-UNIVERSE/airing-go?include_prereleases)](https://github.com/G-A-S-UNIVERSE/airing-go/releases)
+[![Release](https://img.shields.io/github/v/release/airing-labs/airing-go?include_prereleases)](https://github.com/airing-labs/airing-go/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **airing-go** unifies the four operational layers of an FTTH/ISP NOC into a single static binary:
@@ -63,7 +63,7 @@ See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [api/openapi.yaml](api/open
 ### Local Go binary
 
 ```bash
-git clone https://github.com/G-A-S-UNIVERSE/airing-go.git
+git clone https://github.com/airing-labs/airing-go.git
 cd airing-go
 cp .env.example .env
 # Edit .env and set ZABBIX_WEBHOOK_SECRET and AIRING_API_TOKEN
@@ -127,9 +127,9 @@ CI automatically enforces `gofmt`, `go build`, `go vet`, `go test -race`, `golan
 
 | Repository | Description |
 |---|---|
-| **[G-A-S-UNIVERSE/airing](https://github.com/G-A-S-UNIVERSE/airing)** | Python FastAPI reference OLT management API (`v0.1.0`) |
-| **[G-A-S-UNIVERSE/fiberdoctor](https://github.com/G-A-S-UNIVERSE/fiberdoctor)** | Zero-dependency Go FTTH OLT diagnostics CLI & parsers |
-| **[G-A-S-UNIVERSE/fiber-route-kml](https://github.com/G-A-S-UNIVERSE/fiber-route-kml)** | Python FTTx optical route KML/KMZ & 1310/1550 nm link budget tool |
+| **[airing-labs/airing](https://github.com/airing-labs/airing)** | Python FastAPI reference OLT management API (`v0.1.0`) |
+| **[airing-labs/fiberdoctor](https://github.com/airing-labs/fiberdoctor)** | Zero-dependency Go FTTH OLT diagnostics CLI & parsers |
+| **[airing-labs/fiber-route-kml](https://github.com/airing-labs/fiber-route-kml)** | Python FTTx optical route KML/KMZ & 1310/1550 nm link budget tool |
 
 ---
 
@@ -140,4 +140,4 @@ CI automatically enforces `gofmt`, `go build`, `go vet`, `go test -race`, `golan
 
 ## License
 
-MIT © G-A-S-UNIVERSE contributors
+MIT © AiRing Labs contributors

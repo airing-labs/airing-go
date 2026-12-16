@@ -7,7 +7,7 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/olt"
+	"github.com/airing-labs/airing-go/internal/olt"
 )
 
 // maxConfigSnapshotBytes membatasi ukuran potret running-config yang dikirim

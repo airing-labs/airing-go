@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/olt"
+	"github.com/airing-labs/airing-go/internal/olt"
 )
 
 // TestParseONUDetailInfo memverifikasi parser output read-only

@@ -5,9 +5,9 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/olt"
-	_ "github.com/G-A-S-UNIVERSE/airing-go/internal/olt/generic"
-	_ "github.com/G-A-S-UNIVERSE/airing-go/internal/olt/zte"
+	"github.com/airing-labs/airing-go/internal/olt"
+	_ "github.com/airing-labs/airing-go/internal/olt/generic"
+	_ "github.com/airing-labs/airing-go/internal/olt/zte"
 )
 
 type stubAdapter struct {

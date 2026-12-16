@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/zabbix"
+	"github.com/airing-labs/airing-go/internal/zabbix"
 )
 
 type capturedRPC struct {

@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/eventbus"
+	"github.com/airing-labs/airing-go/internal/eventbus"
 )
 
 const defaultOLTKey = "zte_c320"

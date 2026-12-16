@@ -1,4 +1,4 @@
-module github.com/G-A-S-UNIVERSE/airing-go
+module github.com/airing-labs/airing-go
 
 go 1.24.0
 

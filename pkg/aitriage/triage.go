@@ -17,7 +17,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/G-A-S-UNIVERSE/airing-go/pkg/notify"
+	"github.com/airing-labs/airing-go/pkg/notify"
 )
 
 const (

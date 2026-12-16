@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/eventbus"
+	"github.com/airing-labs/airing-go/internal/eventbus"
 )
 
 func TestWriteGateRoutesBlockedWhenDisabledAndRequireConfirmTokenWhenEnabled(t *testing.T) {

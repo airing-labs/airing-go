@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/akvorado"
+	"github.com/airing-labs/airing-go/internal/akvorado"
 )
 
 type capturedGraphReq struct {

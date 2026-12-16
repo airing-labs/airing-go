@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/olt"
+	"github.com/airing-labs/airing-go/internal/olt"
 )
 
 var reBulkPONPowerLine = regexp.MustCompile(`^(?:gpon-onu_)?(\d+/\d+/\d+:\d+)\s+(-?\d+(?:\.\d+)?)\s*\(dbm\)`)

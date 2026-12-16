@@ -16,7 +16,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/olt"
+	"github.com/airing-labs/airing-go/internal/olt"
 )
 
 const confirmTokenTTL = 5 * time.Minute

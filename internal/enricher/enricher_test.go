@@ -7,10 +7,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/akvorado"
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/enricher"
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/eventbus"
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/librenms"
+	"github.com/airing-labs/airing-go/internal/akvorado"
+	"github.com/airing-labs/airing-go/internal/enricher"
+	"github.com/airing-labs/airing-go/internal/eventbus"
+	"github.com/airing-labs/airing-go/internal/librenms"
 )
 
 type mockLibreNMS struct {

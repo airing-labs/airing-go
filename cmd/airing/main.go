@@ -11,15 +11,15 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/akvorado"
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/enricher"
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/eventbus"
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/librenms"
-	_ "github.com/G-A-S-UNIVERSE/airing-go/internal/olt/generic"
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/olt/zte"
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/rules"
-	"github.com/G-A-S-UNIVERSE/airing-go/pkg/aitriage"
-	"github.com/G-A-S-UNIVERSE/airing-go/pkg/notify"
+	"github.com/airing-labs/airing-go/internal/akvorado"
+	"github.com/airing-labs/airing-go/internal/enricher"
+	"github.com/airing-labs/airing-go/internal/eventbus"
+	"github.com/airing-labs/airing-go/internal/librenms"
+	_ "github.com/airing-labs/airing-go/internal/olt/generic"
+	"github.com/airing-labs/airing-go/internal/olt/zte"
+	"github.com/airing-labs/airing-go/internal/rules"
+	"github.com/airing-labs/airing-go/pkg/aitriage"
+	"github.com/airing-labs/airing-go/pkg/notify"
 )
 
 func parseLogLevel(raw string) slog.Level {

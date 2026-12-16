@@ -4,9 +4,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/akvorado"
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/eventbus"
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/rules"
+	"github.com/airing-labs/airing-go/internal/akvorado"
+	"github.com/airing-labs/airing-go/internal/eventbus"
+	"github.com/airing-labs/airing-go/internal/rules"
 )
 
 func TestEngine_Evaluate(t *testing.T) {

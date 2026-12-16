@@ -1,6 +1,6 @@
 # AI Solution Architecture — Agentic ISP & FTTH Operations (`airing-go` + Qwen / Model Studio)
 
-> **Organization:** PT Ring Media Nusantara ([ring.net.id](https://ring.net.id)) · **Open-Source Suite:** [G-A-S-UNIVERSE](https://github.com/G-A-S-UNIVERSE) · **AI Portfolio:** [gatrapurna.ai.id](https://gatrapurna.ai.id)
+> **Organization:** PT Ring Media Nusantara ([ring.net.id](https://ring.net.id)) · **Open-Source Suite:** [AiRing Labs](https://github.com/airing-labs) · **AI Portfolio:** [gatrapurna.ai.id](https://gatrapurna.ai.id)
 
 ---
 

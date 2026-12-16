@@ -13,7 +13,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/eventbus"
+	"github.com/airing-labs/airing-go/internal/eventbus"
 )
 
 const (

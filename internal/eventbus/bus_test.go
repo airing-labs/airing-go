@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/eventbus"
+	"github.com/airing-labs/airing-go/internal/eventbus"
 )
 
 func TestBus_PublishAndDrain100Events(t *testing.T) {

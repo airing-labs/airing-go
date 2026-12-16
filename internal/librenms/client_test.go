@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/librenms"
+	"github.com/airing-labs/airing-go/internal/librenms"
 )
 
 func TestGetDevices_Success(t *testing.T) {

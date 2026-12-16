@@ -12,8 +12,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/olt"
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/olt/zte"
+	"github.com/airing-labs/airing-go/internal/olt"
+	"github.com/airing-labs/airing-go/internal/olt/zte"
 )
 
 const oltCacheTTL = 60 * time.Second

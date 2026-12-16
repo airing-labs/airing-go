@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/olt"
+	"github.com/airing-labs/airing-go/internal/olt"
 )
 
 func init() {
@@ -17,7 +17,7 @@ func init() {
 
 // GenericCLIAdapter bridges to an HTTP CLI proxy that speaks to the OLT
 // via SSH or Telnet and exposes a REST interface.
-// Mirrors airing's GenericCLIAdapter (github.com/G-A-S-UNIVERSE/airing).
+// Mirrors airing's GenericCLIAdapter (github.com/airing-labs/airing).
 type GenericCLIAdapter struct {
 	apiURL string
 	client *http.Client

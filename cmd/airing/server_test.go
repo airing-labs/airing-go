@@ -12,10 +12,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/eventbus"
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/olt"
-	_ "github.com/G-A-S-UNIVERSE/airing-go/internal/olt/generic"
-	"github.com/G-A-S-UNIVERSE/airing-go/internal/olt/zte"
+	"github.com/airing-labs/airing-go/internal/eventbus"
+	"github.com/airing-labs/airing-go/internal/olt"
+	_ "github.com/airing-labs/airing-go/internal/olt/generic"
+	"github.com/airing-labs/airing-go/internal/olt/zte"
 )
 
 type mockOLT struct{}
